@@ -29,6 +29,41 @@ npm run build
 
 輸出目錄為 `public/`。
 
+## 自動 AI 論文文章
+
+`scripts/auto_ai_blog.py` 會每天從 arXiv 抓取最新的 AI / ML / NLP 論文，呼叫
+Gemini 產生繁體中文導讀文章，輸出到 `source/_posts/`，並自動 commit / push。
+
+- 已發布的論文 ID 會記錄在 `.auto_blog_history.json`，避免重複發文。
+- 每次執行只會發布一篇尚未寫過的論文。
+- 文章 front matter 已包含 `title`、`date`、`description`、`tags`、`categories`
+  與 `source_paper`，可直接由 Hexo 建置。
+- 排程 workflow：`.github/workflows/auto-ai-blog.yml`，每天台灣時間 09:00 執行。
+
+### 啟用方式
+
+1. 到 GitHub repo 的 **Settings → Secrets and variables → Actions**，新增
+   repository secret `GEMINI_API_KEY`（可至 Google AI Studio 申請）。
+2. 到 **Actions → Auto AI Research Blog → Run workflow** 手動測試一次。
+3. 若要調整 Gemini 模型，修改 workflow 內的 `GEMINI_MODEL` 即可。
+
+### 本機測試
+
+```bash
+# 只預覽，不寫檔、不更新紀錄、不推送
+GEMINI_API_KEY="你的金鑰" python3 scripts/auto_ai_blog.py --dry-run
+
+# 正式產生文章（不推送）
+GEMINI_API_KEY="你的金鑰" python3 scripts/auto_ai_blog.py
+
+# 產生文章並自動 commit / push
+GEMINI_API_KEY="你的金鑰" python3 scripts/auto_ai_blog.py --git-push
+```
+
+> 腳本只用 Python 標準函式庫，不需要額外安裝套件。由於 workflow 使用
+> `GITHUB_TOKEN` 推送，push 事件不會自動觸發 `pages.yml`，因此腳本發布成功後
+> 會再以 `workflow_dispatch` 明確觸發 Pages 部署。
+
 ## 部署到 GitHub Pages
 
 1. 在 GitHub 建立新的 repository（不需要先勾選任何模板）。

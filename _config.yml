@@ -9,7 +9,7 @@ description: ''
 keywords:
 author: 'Lee'
 language: zh-TW
-timezone: ''
+timezone: 'Asia/Taipei'
 
 # URL
 ## GitHub Actions 部署時會自動覆寫 url 與 root，本地預覽不需要修改。
