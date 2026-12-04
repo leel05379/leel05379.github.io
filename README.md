@@ -56,7 +56,30 @@ workflow 會用 `actions/configure-pages` 的輸出，自動把 `_config.yml` �
 - 站點設定：`_config.yml`
 - Butterfly 主題設定：`_config.butterfly.yml`
 - 本地搜尋：`hexo-generator-searchdb`（輸出 `search.json`）
+- 季節配色：`source/css/season.css`、`source/js/season-theme.js`
 - 自訂網域：將網域寫入 `source/CNAME`，並在 GitHub Pages 設定中填寫 custom domain。
+
+## 季節配色
+
+網站會依訪客瀏覽器的月份自動切換配色與橫幅：
+
+| 季節 | 月份 | 主色 |
+| --- | --- | --- |
+| 春 | 3–5 月 | 粉紅／嫩綠 |
+| 夏 | 6–8 月 | 海洋藍／金黃 |
+| 秋 | 9–11 月 | 橙紅／琥珀 |
+| 冬 | 12–2 月 | 冰藍／雪白 |
+
+每一季都有對應的淺色與深色模式。想預覽其他季節，可在網址加上 `?season=`：
+
+```text
+https://leel05379.github.io/?season=spring
+https://leel05379.github.io/?season=summer
+https://leel05379.github.io/?season=autumn
+https://leel05379.github.io/?season=winter
+```
+
+> 預覽參數只影響當前頁面，重新整理或點擊站內連結後會回到自動判定。
 
 ## 常用指令
 

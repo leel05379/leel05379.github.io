@@ -1,0 +1,269 @@
+/* ==========================================================================
+   季節配色：由 /js/season-theme.js 依瀏覽器日期設定 html[data-season]
+   春：3-5 月 / 夏：6-8 月 / 秋：9-11 月 / 冬：12-2 月
+   ========================================================================== */
+
+:root {
+  --season-accent: #6366f1;
+  --season-accent-rgb: 99, 102, 241;
+  --season-accent-2: #8b5cf6;
+  --season-accent-strong: #f43f5e;
+  --season-accent-strong-rgb: 244, 63, 94;
+  --season-link: #4f46e5;
+  --season-soft: #eef2ff;
+  --season-soft-strong: #c7d2fe;
+  --season-meta: #6b7280;
+  --season-code: #e11d48;
+  --season-code-bg: rgba(99, 102, 241, 0.06);
+  --season-hover-bg: rgba(99, 102, 241, 0.7);
+  --season-bg: #ffffff;
+  --season-card: #ffffff;
+  --season-sidebar: #f6f8fa;
+  --season-search: #f6f8fa;
+  --season-text: #1f2d3d;
+  --season-hr: #c7d2fe;
+  --season-selection: #c7d2fe;
+  --season-mark: rgba(0, 0, 0, 0.3);
+  --season-banner: url('../img/banner.svg');
+}
+
+/* 春 */
+html[data-season="spring"] {
+  --season-accent: #d94f7a;
+  --season-accent-rgb: 217, 79, 122;
+  --season-accent-2: #7fb77e;
+  --season-accent-strong: #be185d;
+  --season-accent-strong-rgb: 190, 24, 93;
+  --season-link: #be185d;
+  --season-soft: #fde7ef;
+  --season-soft-strong: #f8cfe0;
+  --season-meta: #8a6b77;
+  --season-code: #be185d;
+  --season-code-bg: rgba(217, 79, 122, 0.07);
+  --season-hover-bg: rgba(217, 79, 122, 0.7);
+  --season-bg: #fff7fa;
+  --season-card: #ffffff;
+  --season-sidebar: #fdf0f5;
+  --season-search: #fdf0f5;
+  --season-text: #3d2b33;
+  --season-hr: #f6c9d8;
+  --season-selection: #f8cfe0;
+  --season-mark: rgba(61, 43, 51, 0.3);
+  --season-banner: url('../img/banner-spring.svg');
+}
+
+html[data-theme="dark"][data-season="spring"] {
+  --season-accent: #f472b6;
+  --season-accent-rgb: 244, 114, 182;
+  --season-accent-2: #86efac;
+  --season-accent-strong: #fb7185;
+  --season-accent-strong-rgb: 251, 113, 133;
+  --season-link: #f9a8d4;
+  --season-soft: rgba(244, 114, 182, 0.12);
+  --season-soft-strong: rgba(244, 114, 182, 0.28);
+  --season-meta: rgba(255, 255, 255, 0.55);
+  --season-code: #f9a8d4;
+  --season-code-bg: rgba(244, 114, 182, 0.12);
+  --season-hover-bg: rgba(244, 114, 182, 0.55);
+  --season-bg: #140f12;
+  --season-card: #1d1519;
+  --season-sidebar: #170f14;
+  --season-search: #1d1519;
+  --season-text: rgba(255, 255, 255, 0.9);
+  --season-hr: rgba(244, 114, 182, 0.35);
+  --season-selection: rgba(244, 114, 182, 0.4);
+  --season-mark: rgba(0, 0, 0, 0.55);
+  --season-banner: url('../img/banner-spring.svg');
+}
+
+/* 夏 */
+html[data-season="summer"] {
+  --season-accent: #0284c7;
+  --season-accent-rgb: 2, 132, 199;
+  --season-accent-2: #f59e0b;
+  --season-accent-strong: #0369a1;
+  --season-accent-strong-rgb: 3, 105, 161;
+  --season-link: #0369a1;
+  --season-soft: #e0f2fe;
+  --season-soft-strong: #bae6fd;
+  --season-meta: #64748b;
+  --season-code: #0e7490;
+  --season-code-bg: rgba(2, 132, 199, 0.07);
+  --season-hover-bg: rgba(2, 132, 199, 0.7);
+  --season-bg: #f5fbff;
+  --season-card: #ffffff;
+  --season-sidebar: #eef8ff;
+  --season-search: #eef8ff;
+  --season-text: #0c2a3a;
+  --season-hr: #bae6fd;
+  --season-selection: #bae6fd;
+  --season-mark: rgba(12, 42, 58, 0.3);
+  --season-banner: url('../img/banner-summer.svg');
+}
+
+html[data-theme="dark"][data-season="summer"] {
+  --season-accent: #38bdf8;
+  --season-accent-rgb: 56, 189, 248;
+  --season-accent-2: #fbbf24;
+  --season-accent-strong: #0ea5e9;
+  --season-accent-strong-rgb: 14, 165, 233;
+  --season-link: #7dd3fc;
+  --season-soft: rgba(56, 189, 248, 0.12);
+  --season-soft-strong: rgba(56, 189, 248, 0.28);
+  --season-meta: rgba(255, 255, 255, 0.55);
+  --season-code: #7dd3fc;
+  --season-code-bg: rgba(56, 189, 248, 0.12);
+  --season-hover-bg: rgba(56, 189, 248, 0.55);
+  --season-bg: #071018;
+  --season-card: #0d1a24;
+  --season-sidebar: #08121b;
+  --season-search: #0d1a24;
+  --season-text: rgba(255, 255, 255, 0.9);
+  --season-hr: rgba(56, 189, 248, 0.35);
+  --season-selection: rgba(56, 189, 248, 0.4);
+  --season-mark: rgba(0, 0, 0, 0.55);
+  --season-banner: url('../img/banner-summer.svg');
+}
+
+/* 秋 */
+html[data-season="autumn"] {
+  --season-accent: #c2410c;
+  --season-accent-rgb: 194, 65, 12;
+  --season-accent-2: #d97706;
+  --season-accent-strong: #9a3412;
+  --season-accent-strong-rgb: 154, 52, 18;
+  --season-link: #9a3412;
+  --season-soft: #ffedd5;
+  --season-soft-strong: #fed7aa;
+  --season-meta: #8a6b4d;
+  --season-code: #9a3412;
+  --season-code-bg: rgba(194, 65, 12, 0.07);
+  --season-hover-bg: rgba(194, 65, 12, 0.7);
+  --season-bg: #fffaf3;
+  --season-card: #ffffff;
+  --season-sidebar: #fff5e8;
+  --season-search: #fff5e8;
+  --season-text: #3b2a1e;
+  --season-hr: #fed7aa;
+  --season-selection: #fed7aa;
+  --season-mark: rgba(59, 42, 30, 0.3);
+  --season-banner: url('../img/banner-autumn.svg');
+}
+
+html[data-theme="dark"][data-season="autumn"] {
+  --season-accent: #f59e0b;
+  --season-accent-rgb: 245, 158, 11;
+  --season-accent-2: #fcd34d;
+  --season-accent-strong: #f97316;
+  --season-accent-strong-rgb: 249, 115, 22;
+  --season-link: #fbbf24;
+  --season-soft: rgba(245, 158, 11, 0.12);
+  --season-soft-strong: rgba(245, 158, 11, 0.3);
+  --season-meta: rgba(255, 255, 255, 0.55);
+  --season-code: #fbbf24;
+  --season-code-bg: rgba(245, 158, 11, 0.12);
+  --season-hover-bg: rgba(245, 158, 11, 0.55);
+  --season-bg: #140f0a;
+  --season-card: #1f1710;
+  --season-sidebar: #17110b;
+  --season-search: #1f1710;
+  --season-text: rgba(255, 255, 255, 0.9);
+  --season-hr: rgba(245, 158, 11, 0.35);
+  --season-selection: rgba(245, 158, 11, 0.4);
+  --season-mark: rgba(0, 0, 0, 0.55);
+  --season-banner: url('../img/banner-autumn.svg');
+}
+
+/* 冬 */
+html[data-season="winter"] {
+  --season-accent: #2563eb;
+  --season-accent-rgb: 37, 99, 235;
+  --season-accent-2: #64748b;
+  --season-accent-strong: #1d4ed8;
+  --season-accent-strong-rgb: 29, 78, 216;
+  --season-link: #1d4ed8;
+  --season-soft: #e0f2fe;
+  --season-soft-strong: #bfdbfe;
+  --season-meta: #64748b;
+  --season-code: #1d4ed8;
+  --season-code-bg: rgba(37, 99, 235, 0.07);
+  --season-hover-bg: rgba(37, 99, 235, 0.7);
+  --season-bg: #f6f9ff;
+  --season-card: #ffffff;
+  --season-sidebar: #eef4ff;
+  --season-search: #eef4ff;
+  --season-text: #1e293b;
+  --season-hr: #dbeafe;
+  --season-selection: #bfdbfe;
+  --season-mark: rgba(30, 41, 59, 0.3);
+  --season-banner: url('../img/banner-winter.svg');
+}
+
+html[data-theme="dark"][data-season="winter"] {
+  --season-accent: #60a5fa;
+  --season-accent-rgb: 96, 165, 250;
+  --season-accent-2: #94a3b8;
+  --season-accent-strong: #3b82f6;
+  --season-accent-strong-rgb: 59, 130, 246;
+  --season-link: #93c5fd;
+  --season-soft: rgba(96, 165, 250, 0.12);
+  --season-soft-strong: rgba(96, 165, 250, 0.3);
+  --season-meta: rgba(255, 255, 255, 0.55);
+  --season-code: #93c5fd;
+  --season-code-bg: rgba(96, 165, 250, 0.12);
+  --season-hover-bg: rgba(96, 165, 250, 0.55);
+  --season-bg: #0b1018;
+  --season-card: #121a26;
+  --season-sidebar: #0c121c;
+  --season-search: #121a26;
+  --season-text: rgba(255, 255, 255, 0.9);
+  --season-hr: rgba(96, 165, 250, 0.35);
+  --season-selection: rgba(96, 165, 250, 0.4);
+  --season-mark: rgba(0, 0, 0, 0.55);
+  --season-banner: url('../img/banner-winter.svg');
+}
+
+/* 把季節色接到 Butterfly 的變數 */
+html[data-season] {
+  --btn-bg: var(--season-accent);
+  --btn-hover-color: var(--season-accent-strong);
+  --scrollbar-color: var(--season-accent);
+  --default-bg-color: var(--season-accent);
+  --pseudo-hover: var(--season-accent-strong);
+  --text-bg-hover: var(--season-hover-bg);
+  --hr-border: var(--season-hr);
+  --hr-before-color: var(--season-hr);
+  --card-meta: var(--season-meta);
+  --toc-link-color: var(--season-meta);
+  --blockquote-bg: var(--season-soft);
+  --global-bg: var(--season-bg);
+  --card-bg: var(--season-card);
+  --sidebar-bg: var(--season-sidebar);
+  --sidebar-menu-bg: var(--season-card);
+  --search-bg: var(--season-search);
+  --text-highlight-color: var(--season-text);
+  --mark-bg: var(--season-mark);
+  --card-box-shadow: 0 3px 8px 6px rgba(var(--season-accent-rgb), 0.06);
+  --card-hover-box-shadow: 0 3px 8px 6px rgba(var(--season-accent-rgb), 0.12);
+}
+
+html[data-season] #page-header {
+  background-image: var(--season-banner) !important;
+}
+
+html[data-season] ::selection {
+  background: var(--season-selection);
+  color: var(--season-text);
+}
+
+html,
+body,
+#page-header,
+#nav,
+#aside-content,
+#footer,
+.card-widget,
+.recent-post-item {
+  transition: background-color 0.5s ease, border-color 0.5s ease,
+    color 0.5s ease, box-shadow 0.5s ease;
+}
