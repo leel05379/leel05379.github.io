@@ -54,7 +54,8 @@ workflow 會用 `actions/configure-pages` 的輸出，自動把 `_config.yml` �
 ## 設定
 
 - 站點設定：`_config.yml`
-- Landscape 主題設定：`_config.landscape.yml`
+- Butterfly 主題設定：`_config.butterfly.yml`
+- 本地搜尋：`hexo-generator-searchdb`（輸出 `search.json`）
 - 自訂網域：將網域寫入 `source/CNAME`，並在 GitHub Pages 設定中填寫 custom domain。
 
 ## 常用指令
