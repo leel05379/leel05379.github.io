@@ -2,6 +2,9 @@
 
 以 Hexo 建立的靜態部落格，透過 GitHub Actions 部署到 GitHub Pages。
 
+- 網站：<https://leel05379.github.io/>
+- Repo：<https://github.com/leel05379/leel05379.github.io>
+
 ## 本地開發
 
 ```bash
