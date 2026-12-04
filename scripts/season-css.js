@@ -14,6 +14,10 @@ const COLOR_REPLACEMENTS = [
   [/#6b7280/gi, 'var(--season-meta)'],
   [/#e11d48/gi, 'var(--season-code)'],
   [/#eef2ff/gi, 'var(--season-soft)'],
+  // Butterfly 由主色自動衍生的淺色（導覽底線、文章排序線、時間軸底色）
+  [/#9294f5/gi, 'var(--season-accent)'],
+  [/#c1c2f9/gi, 'var(--season-soft-strong)'],
+  [/#e8e8fd/gi, 'var(--season-soft)'],
   [/rgba\(99,\s*102,\s*241,\s*0?\.06\)/gi, 'var(--season-code-bg)'],
   [/rgba\(99,\s*102,\s*241,\s*0?\.7\)/gi, 'var(--season-hover-bg)'],
   [/rgba\(99,\s*102,\s*241,\s*/gi, 'rgba(var(--season-accent-rgb), '],
